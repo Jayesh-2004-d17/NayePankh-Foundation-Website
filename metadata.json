@@ -1,0 +1,6 @@
+{
+  "name": "NayePankh Foundation",
+  "description": "A modern, fully responsive web platform for NayePankh Foundation, showcasing student development programs, internships, volunteer opportunities, and social impact initiatives with an elegant user interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
